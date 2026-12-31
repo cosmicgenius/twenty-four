@@ -85,7 +85,8 @@ class Node():
     parent_action_idx: Optional[np.intp]
 
     # see https://dke.maastrichtuniversity.nl/m.winands/documents/CGSameGame.pdf
-    def __init__(self, state: tuple[NumHist, ...], parent: Optional['Node'], parent_action_idx: Optional[np.intp],
+    def __init__(self, state: tuple[NumHist, ...], 
+                 parent: Optional['Node'], parent_action_idx: Optional[np.intp],
                  purity_debt: int = 0):
         self.state = state
         self.actions = get_actions(state)
